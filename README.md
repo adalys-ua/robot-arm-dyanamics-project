@@ -82,16 +82,14 @@ cad/     SolidWorks files, assembly.pdf, mass properties
 code/    arm_sim.py
 media/   arm_animation.gif, plots.png, frames.png
 README.md
-6. AI Tools Used
+
+7. AI Tools Used
 
 Tool: Claude (Anthropic).
 
 What I asked	What the AI produced	What I did myself
 Shared the project requirements and asked how to get started	Overview of workflow and example systems	Chose the robotic arm and the planar scope
-Uploaded my SolidWorks screenshot and asked how to set up frames	Suggested frame locations and the kinematic equations	Decided which points to track and wrote the justifications
-Asked how to measure link lengths in SolidWorks	Instructions for the Measure tool (center to center)	Measured the 80 / 80 / 50 mm link lengths on my model
-Asked for a Python simulation using my lengths	arm_sim.py (kinematics + animation + plots)	Ran it, adjusted parameters, checked results against the class equations
-Asked for a README draft	This template	Wrote the reasoning sections and edited the text
+Uploaded my SolidWorks screenshot and asked how to set up frames	Suggested frame locations and the kinematic equations	Decided which points to track
 
 Limitations and Future Work
 The analysis is planar; the base turntable rotation is not included.
