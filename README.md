@@ -60,7 +60,6 @@ applied to each link in the same chain (tangential term $\alpha\times r$ plus ce
 
 Prescribed motion: each joint follows a smooth sinusoid, $\theta_i(t)=\theta_{i,0}+A_i\sin(\Omega_i t)$, so $\dot\theta_i$ and $\ddot\theta_i$ are known exactly.
 
-TODO (optional, for extra credit): add angular momentum or kinetic energy of one link using the link masses and moments of inertia from SolidWorks.
 
 4. Simulation
 
@@ -70,7 +69,6 @@ Plots
 
 Verification: the script compares the analytic tip velocity against a numerical derivative of the tip position (central difference). At $t = 1$ s they agree to about 8 significant figures, which supports the correctness of the derived equations.
 
-TODO: Add 2-3 sentences describing what the plots show (for example, where the tip speed peaks, and why the acceleration is largest when the joints reverse direction) and how closely the motion resembles the real arm.
 
 How to run
 bash
